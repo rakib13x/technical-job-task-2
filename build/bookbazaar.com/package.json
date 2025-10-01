@@ -1,0 +1,11 @@
+{
+  "name": "bookbazaar.com",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npx --no-install vite --config ../../vite.config.js",
+    "build": "npx --no-install vite build --config ../../vite.config.js",
+    "preview": "npx --no-install vite preview --config ../../vite.config.js"
+  }
+}
